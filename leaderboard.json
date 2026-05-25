@@ -1,0 +1,18 @@
+[
+  {
+    "name": "lloyd",
+    "score": 1,
+    "difficulty": "normal",
+    "win_rate": 100.0,
+    "games_played": 1,
+    "date": "2026-03-30 17:02"
+  },
+  {
+    "name": "char",
+    "score": 1,
+    "difficulty": "normal",
+    "win_rate": 100.0,
+    "games_played": 1,
+    "date": "2026-03-30 17:04"
+  }
+]

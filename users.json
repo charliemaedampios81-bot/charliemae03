@@ -1,0 +1,35 @@
+{
+  "dampios": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "created": "2026-03-30 14:19",
+    "stats": {
+      "total_games": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "total_score": 0
+    }
+  },
+  "lloyd": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "created": "2026-03-30 14:19",
+    "stats": {
+      "total_games": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "total_score": 0
+    }
+  },
+  "char": {
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "created": "2026-03-30 17:04",
+    "stats": {
+      "total_games": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "total_score": 0
+    }
+  }
+}
